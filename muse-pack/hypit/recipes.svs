@@ -1,0 +1,273 @@
+<?svml using="@hypit/recipe@1"?>
+
+<sheet version="1">
+  broll.pov-action {
+    material-mode: practical-real;
+    story-shape: single-moment;
+    edit-language: continuous-shot;
+    camera-language: handheld-follow;
+    motion-intensity: readable;
+  }
+
+  broll.pov-steam {
+    material-mode: practical-real;
+    story-shape: process-demo;
+    edit-language: continuous-shot;
+    camera-language: product-macro;
+    motion-intensity: readable;
+  }
+
+  broll.pov-detail {
+    material-mode: practical-real;
+    story-shape: single-moment;
+    edit-language: continuous-shot;
+    camera-language: reference-locked;
+    motion-intensity: micro;
+  }
+
+  film.vertical {
+    background: #141210;
+  }
+
+  /* @kikisdeals native style: restrained small white sans-serif + crisp thin black outline,
+     zero karaoke highlight box, zero colored pill background, max 2 short centered lines. */
+  caption.native {
+    stack-order: 70;
+    x: 0.5;
+    y: 0.40;
+    width: 0.84;
+    height: 0.14;
+    anchor-x: center;
+    anchor-y: center;
+    align: center;
+    block-align: center;
+    inline-size: hug;
+    wrap: word;
+    max-lines: 2;
+    max-words-per-line: 5;
+    line-height: 1.24;
+    size: 30;
+    letter-spacing: 0;
+    fill: #FFFFFF;
+    stroke-color: #1A1A1A;
+    stroke-width: 2;
+    shadow-color: #000000;
+    shadow-opacity: 0.55;
+    shadow-x: 0;
+    shadow-y: 1.5;
+    shadow-blur: 3;
+    background: #00000000;
+    border-color: #00000000;
+    border-width: 0;
+    padding: 0 0;
+    radius: 0;
+    karaoke: off;
+    active-box: off;
+    active-response: none;
+  }
+
+  /* Per-shot safe-zone vertical anchors matching SHOT_LIST_V2.md */
+  caption.pov1 {
+    stack-order: 70;
+    x: 0.5;
+    y: 0.40;
+    width: 0.84;
+    height: 0.14;
+    anchor-x: center;
+    anchor-y: center;
+    align: center;
+    block-align: center;
+    inline-size: hug;
+    wrap: word;
+    max-lines: 2;
+    max-words-per-line: 5;
+    line-height: 1.24;
+    size: 30;
+    fill: #FFFFFF;
+    stroke-color: #1A1A1A;
+    stroke-width: 2;
+    shadow-color: #000000;
+    shadow-opacity: 0.55;
+    shadow-x: 0;
+    shadow-y: 1.5;
+    shadow-blur: 3;
+    background: #00000000;
+    border-color: #00000000;
+    border-width: 0;
+    padding: 0 0;
+    radius: 0;
+    karaoke: off;
+    active-box: off;
+    active-response: none;
+  }
+
+  caption.pov2 {
+    stack-order: 70;
+    x: 0.5;
+    y: 0.30;
+    width: 0.84;
+    height: 0.14;
+    anchor-x: center;
+    anchor-y: center;
+    align: center;
+    block-align: center;
+    inline-size: hug;
+    wrap: word;
+    max-lines: 2;
+    max-words-per-line: 5;
+    line-height: 1.24;
+    size: 30;
+    fill: #FFFFFF;
+    stroke-color: #1A1A1A;
+    stroke-width: 2;
+    shadow-color: #000000;
+    shadow-opacity: 0.55;
+    shadow-x: 0;
+    shadow-y: 1.5;
+    shadow-blur: 3;
+    background: #00000000;
+    border-color: #00000000;
+    border-width: 0;
+    padding: 0 0;
+    radius: 0;
+    karaoke: off;
+    active-box: off;
+    active-response: none;
+  }
+
+  caption.pov3 {
+    stack-order: 70;
+    x: 0.5;
+    y: 0.84;
+    width: 0.84;
+    height: 0.14;
+    anchor-x: center;
+    anchor-y: center;
+    align: center;
+    block-align: center;
+    inline-size: hug;
+    wrap: word;
+    max-lines: 2;
+    max-words-per-line: 5;
+    line-height: 1.24;
+    size: 30;
+    fill: #FFFFFF;
+    stroke-color: #1A1A1A;
+    stroke-width: 2;
+    shadow-color: #000000;
+    shadow-opacity: 0.55;
+    shadow-x: 0;
+    shadow-y: 1.5;
+    shadow-blur: 3;
+    background: #00000000;
+    border-color: #00000000;
+    border-width: 0;
+    padding: 0 0;
+    radius: 0;
+    karaoke: off;
+    active-box: off;
+    active-response: none;
+  }
+
+  caption.pov4 {
+    stack-order: 70;
+    x: 0.5;
+    y: 0.24;
+    width: 0.84;
+    height: 0.14;
+    anchor-x: center;
+    anchor-y: center;
+    align: center;
+    block-align: center;
+    inline-size: hug;
+    wrap: word;
+    max-lines: 2;
+    max-words-per-line: 5;
+    line-height: 1.24;
+    size: 30;
+    fill: #FFFFFF;
+    stroke-color: #1A1A1A;
+    stroke-width: 2;
+    shadow-color: #000000;
+    shadow-opacity: 0.55;
+    shadow-x: 0;
+    shadow-y: 1.5;
+    shadow-blur: 3;
+    background: #00000000;
+    border-color: #00000000;
+    border-width: 0;
+    padding: 0 0;
+    radius: 0;
+    karaoke: off;
+    active-box: off;
+    active-response: none;
+  }
+
+  caption.pov5 {
+    stack-order: 70;
+    x: 0.5;
+    y: 0.38;
+    width: 0.84;
+    height: 0.14;
+    anchor-x: center;
+    anchor-y: center;
+    align: center;
+    block-align: center;
+    inline-size: hug;
+    wrap: word;
+    max-lines: 2;
+    max-words-per-line: 5;
+    line-height: 1.24;
+    size: 30;
+    fill: #FFFFFF;
+    stroke-color: #1A1A1A;
+    stroke-width: 2;
+    shadow-color: #000000;
+    shadow-opacity: 0.55;
+    shadow-x: 0;
+    shadow-y: 1.5;
+    shadow-blur: 3;
+    background: #00000000;
+    border-color: #00000000;
+    border-width: 0;
+    padding: 0 0;
+    radius: 0;
+    karaoke: off;
+    active-box: off;
+    active-response: none;
+  }
+
+  caption.pov6 {
+    stack-order: 70;
+    x: 0.5;
+    y: 0.24;
+    width: 0.84;
+    height: 0.14;
+    anchor-x: center;
+    anchor-y: center;
+    align: center;
+    block-align: center;
+    inline-size: hug;
+    wrap: word;
+    max-lines: 2;
+    max-words-per-line: 5;
+    line-height: 1.24;
+    size: 30;
+    fill: #FFFFFF;
+    stroke-color: #1A1A1A;
+    stroke-width: 2;
+    shadow-color: #000000;
+    shadow-opacity: 0.55;
+    shadow-x: 0;
+    shadow-y: 1.5;
+    shadow-blur: 3;
+    background: #00000000;
+    border-color: #00000000;
+    border-width: 0;
+    padding: 0 0;
+    radius: 0;
+    karaoke: off;
+    active-box: off;
+    active-response: none;
+  }
+</sheet>

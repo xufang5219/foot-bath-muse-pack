@@ -1,0 +1,252 @@
+<?svml using="@hypit/markup@1"?>
+
+<svml>
+  <import from="@hypit/script@1"/>
+  <import as="text" from="@hypit/text@1"/>
+  <import as="asset" from="@hypit/media@1"/>
+  <import as="fish" from="@hypit/fishaudio-speech@1"/>
+  <import as="seedance" from="@hypit/seedance@1"/>
+  <import as="mediaop" from="@hypit/media-operations@1"/>
+  <import as="whisperx" from="@hypit/whisperx@1"/>
+  <import as="semantic" from="@hypit/narrative-temporal@1"/>
+  <import as="narrative-caption" from="@hypit/narrative-caption@1"/>
+  <import as="time" from="@hypit/timeline-author@1"/>
+  <import as="visual" from="@hypit/visual-track@1"/>
+  <import as="audio" from="@hypit/audio-track@1"/>
+  <import as="caption" from="@hypit/caption@1"/>
+  <import as="caption-fine" from="@hypit/caption-fine@1"/>
+  <import as="fonts" from="@hypit/fontsource@1"/>
+  <import as="space" from="@hypit/spatial@1"/>
+  <import as="film" from="@hypit/film@1"/>
+  <import as="html" from="@hypit/html-video@1"/>
+  <import as="recipes" source="../recipes.svs"/>
+  <import as="broll-kit" source="@hypit/seedance-kits/broll"/>
+
+  <!-- v2 True 1:1 Faceless POV Remake of @kikisdeals Steam Cleaner (38.9M views):
+       - 0.0s action in frame, 100% faceless first-person POV
+       - Top black serif italic hook title ("Lazy But Satisfying / Couch Foot Soak", 0.0-5.2s)
+       - Restrained small white outlined captions, zero karaoke highlight boxes, zero CTA cards
+       - Pure hot water + steam, zero invented electronics, zero bath salts -->
+  <script id="story">
+    <shot1_hook>
+      <HOST>@{roast_hook}Apparently resting in my house is optional,@{/roast_hook} || so I hide this @{feature_fold}foldable tub under our couch.@{/feature_fold}
+    </shot1_hook>
+    <shot2_expand>
+      <HOST>@{family_roast}My husband laughed when it arrived.@{/family_roast} || @{empathy_twist}Honestly, now he steals it every night.@{/empathy_twist}
+    </shot2_expand>
+    <shot3_steam>
+      <HOST>@{manual_clarity}No cords or clutter.@{/manual_clarity} || Just plain @{steam_climax}hot water from the kettle and real steam.@{/steam_climax}
+    </shot3_steam>
+    <shot4_lid>
+      <HOST>And this @{feature_lid}half lid holds the warmth in@{/feature_lid} || @{rug_proof}without splashing my rug.@{/rug_proof}
+    </shot4_lid>
+    <shot5_payoff>
+      <HOST>@{viewer_check}Flex your toes for five seconds.@{/viewer_check} || I promise you'll notice how tired your feet actually feel.
+    </shot5_payoff>
+    <shot6_cta>
+      <HOST>@{store_proof}Tucks right beside the couch.@{/store_proof} || @{soft_cta}I linked it down below if you're a homebody like me.@{/soft_cta}
+    </shot6_cta>
+  </script>
+
+  <!-- 6 consistent 9:16 faceless POV keyframes anchored to ../../assets/product-ref.jpeg -->
+  <asset:Image id="pov1-img" src="../assets/pov1_pull_under_sofa.jpg"/>
+  <asset:Image id="pov2-img" src="../assets/pov2_pop_open.jpg"/>
+  <asset:Image id="pov3-img" src="../assets/pov3_pour_steam.jpg"/>
+  <asset:Image id="pov4-img" src="../assets/pov4_half_lid_splash.jpg"/>
+  <asset:Image id="pov5-img" src="../assets/pov5_pov_soak_mug.jpg"/>
+  <asset:Image id="pov6-img" src="../assets/pov6_fold_flat_store.jpg"/>
+
+  <!-- Voiceover design & per-shot narration synthesis (Fish Audio BYOK / HypiHub) -->
+  <text:Value id="host-voice-sample">Apparently resting in my house is optional, so I hide this foldable tub under our couch.</text:Value>
+  <fish:VoiceDesign id="host-voice" speech={host-voice-sample}>
+    A relatable American woman in her early thirties with a warm, slightly dry contralto voice, speaking casually like chatting with a close friend in her living room. Relaxed unhurried pacing with deadpan household humor and cozy genuine warmth.
+  </fish:VoiceDesign>
+
+  <fish:VoiceClone id="pov1-vo" speech={story.segment.shot1_hook.speech} voice={host-voice.reference}/>
+  <fish:VoiceClone id="pov2-vo" speech={story.segment.shot2_expand.speech} voice={host-voice.reference}/>
+  <fish:VoiceClone id="pov3-vo" speech={story.segment.shot3_steam.speech} voice={host-voice.reference}/>
+  <fish:VoiceClone id="pov4-vo" speech={story.segment.shot4_lid.speech} voice={host-voice.reference}/>
+  <fish:VoiceClone id="pov5-vo" speech={story.segment.shot5_payoff.speech} voice={host-voice.reference}/>
+  <fish:VoiceClone id="pov6-vo" speech={story.segment.shot6_cta.speech} voice={host-voice.reference}/>
+
+  <!-- Silent faceless POV motion prompts grounded in each keyframe -->
+  <text:Value id="pov1-story">
+    Use @image1 as the exact opening frame. Raw authentic iPhone 9:16 first-person POV, zero face.
+    Hands wearing cream chunky-knit sweater cuffs smoothly slide the fully collapsed flat grey-and-white foldable foot bath tub halfway out from under the warm greige linen sofa on the honey oak floor.
+    Keep the bright uncluttered sofa cushion at the top calm for the black serif hook title. Subtle natural handheld breathing.
+  </text:Value>
+  <text:Value id="pov2-story">
+    Use @image1 as the exact starting composition. Faceless POV looking down at the vintage patterned area rug.
+    Both hands grip the opposite recessed white rim notches and gently pop open the medium-grey accordion-pleated silicone walls from half-open to fully expanded, letting warm floor lamp light graze the silicone creases.
+    No cords, no buttons, no water yet.
+  </text:Value>
+  <text:Value id="pov3-story">
+    Use @image1 as the exact close-up starting composition. Faceless POV.
+    Right hand smoothly tilts the matte white gooseneck kettle to pour a thin steady stream of pure clear hot water into the open half of the grey-and-white foot bath tub.
+    Soft organic wispy white steam curls gently upward against the shadowed sofa backdrop into warm amber lamp light. Pure clear water only, zero bath salts or foam.
+  </text:Value>
+  <text:Value id="pov4-story">
+    Use @image1 as the exact starting composition. Faceless close-up POV.
+    Fingertips gently tap and rest along the edge of the flat D-shaped light-grey rigid half-cover lid seated flush over the front half of the rim, showing faint micro-condensation along the inner bevel and soft steam rising gently from warm clear water.
+    Keep the surrounding vintage floral rug completely bone dry.
+  </text:Value>
+  <text:Value id="pov5-story">
+    Use @image1 as the exact seated downward first-person POV. Zero face.
+    Bare feet in cuffed heather-grey ribbed sweatpants gently flex their toes inside the clear warm water (honest ankle-low depth) beneath the light-grey half-cover lid while delicate wisps of steam drift upward.
+    In the upper-left corner, the left hand steadies the exact oatmeal-glazed raw-clay ceramic mug.
+  </text:Value>
+  <text:Value id="pov6-story">
+    Use @image1 as the exact starting composition in the living room corner. Faceless POV.
+    Right hand smoothly slides the fully collapsed flat grey-and-white foot bath tub vertically into the open narrow gap between the greige sofa armrest and the rustic wooden side table holding the matching ceramic mug.
+    Gentle handheld settle at the end.
+  </text:Value>
+
+  <text:Render id="pov1-prompt" template={broll-kit.broll-v1} recipe={recipes.broll.pov-action}>
+    <text:Set name="story" text={pov1-story}/>
+  </text:Render>
+  <text:Render id="pov2-prompt" template={broll-kit.broll-v1} recipe={recipes.broll.pov-action}>
+    <text:Set name="story" text={pov2-story}/>
+  </text:Render>
+  <text:Render id="pov3-prompt" template={broll-kit.broll-v1} recipe={recipes.broll.pov-steam}>
+    <text:Set name="story" text={pov3-story}/>
+  </text:Render>
+  <text:Render id="pov4-prompt" template={broll-kit.broll-v1} recipe={recipes.broll.pov-detail}>
+    <text:Set name="story" text={pov4-story}/>
+  </text:Render>
+  <text:Render id="pov5-prompt" template={broll-kit.broll-v1} recipe={recipes.broll.pov-detail}>
+    <text:Set name="story" text={pov5-story}/>
+  </text:Render>
+  <text:Render id="pov6-prompt" template={broll-kit.broll-v1} recipe={recipes.broll.pov-action}>
+    <text:Set name="story" text={pov6-story}/>
+  </text:Render>
+
+  <!-- 6 silent Seedance reference clips (durations <= 7s matching VO cadence) -->
+  <seedance:ReferenceVideo id="pov1-take" model="mini" prompt={pov1-prompt}
+    duration="6" resolution="720p" aspect-ratio="9:16" generate-audio="false">
+    <seedance:Reference image={pov1-img} person-reference="false"/>
+  </seedance:ReferenceVideo>
+  <seedance:ReferenceVideo id="pov2-take" model="mini" prompt={pov2-prompt}
+    duration="5" resolution="720p" aspect-ratio="9:16" generate-audio="false">
+    <seedance:Reference image={pov2-img} person-reference="false"/>
+  </seedance:ReferenceVideo>
+  <seedance:ReferenceVideo id="pov3-take" model="mini" prompt={pov3-prompt}
+    duration="6" resolution="720p" aspect-ratio="9:16" generate-audio="false">
+    <seedance:Reference image={pov3-img} person-reference="false"/>
+  </seedance:ReferenceVideo>
+  <seedance:ReferenceVideo id="pov4-take" model="mini" prompt={pov4-prompt}
+    duration="5" resolution="720p" aspect-ratio="9:16" generate-audio="false">
+    <seedance:Reference image={pov4-img} person-reference="false"/>
+  </seedance:ReferenceVideo>
+  <seedance:ReferenceVideo id="pov5-take" model="mini" prompt={pov5-prompt}
+    duration="6" resolution="720p" aspect-ratio="9:16" generate-audio="false">
+    <seedance:Reference image={pov5-img} person-reference="false"/>
+  </seedance:ReferenceVideo>
+  <seedance:ReferenceVideo id="pov6-take" model="mini" prompt={pov6-prompt}
+    duration="6" resolution="720p" aspect-ratio="9:16" generate-audio="false">
+    <seedance:Reference image={pov6-img} person-reference="false"/>
+  </seedance:ReferenceVideo>
+
+  <space:Canvas id="vertical" width="720" height="1280"/>
+  <space:Frame id="full-frame" within={vertical.bounds}
+    left="0%" top="0%" right="100%" bottom="100%"/>
+  <time:Clock id="clock" frame-rate="30"/>
+
+  <!-- Normalize silent video clips & narration tracks -->
+  <mediaop:Normalize id="pov1-vid" source={pov1-take.video}
+    video="primary-moving" audio="none" span-authority="video" clock={clock}/>
+  <mediaop:Normalize id="pov2-vid" source={pov2-take.video}
+    video="primary-moving" audio="none" span-authority="video" clock={clock}/>
+  <mediaop:Normalize id="pov3-vid" source={pov3-take.video}
+    video="primary-moving" audio="none" span-authority="video" clock={clock}/>
+  <mediaop:Normalize id="pov4-vid" source={pov4-take.video}
+    video="primary-moving" audio="none" span-authority="video" clock={clock}/>
+  <mediaop:Normalize id="pov5-vid" source={pov5-take.video}
+    video="primary-moving" audio="none" span-authority="video" clock={clock}/>
+  <mediaop:Normalize id="pov6-vid" source={pov6-take.video}
+    video="primary-moving" audio="none" span-authority="video" clock={clock}/>
+
+  <mediaop:Normalize id="pov1-aud" source={pov1-vo.audio}
+    video="none" audio="default" span-authority="audio" clock={clock}/>
+  <mediaop:Normalize id="pov2-aud" source={pov2-vo.audio}
+    video="none" audio="default" span-authority="audio" clock={clock}/>
+  <mediaop:Normalize id="pov3-aud" source={pov3-vo.audio}
+    video="none" audio="default" span-authority="audio" clock={clock}/>
+  <mediaop:Normalize id="pov4-aud" source={pov4-vo.audio}
+    video="none" audio="default" span-authority="audio" clock={clock}/>
+  <mediaop:Normalize id="pov5-aud" source={pov5-vo.audio}
+    video="none" audio="default" span-authority="audio" clock={clock}/>
+  <mediaop:Normalize id="pov6-aud" source={pov6-vo.audio}
+    video="none" audio="default" span-authority="audio" clock={clock}/>
+
+  <whisperx:Alignment id="pov1-align" narrative={story}
+    segment={story.segment.shot1_hook} media={pov1-aud.media} domain={pov1-aud.domain} language="en"/>
+  <whisperx:Alignment id="pov2-align" narrative={story}
+    segment={story.segment.shot2_expand} media={pov2-aud.media} domain={pov2-aud.domain} language="en"/>
+  <whisperx:Alignment id="pov3-align" narrative={story}
+    segment={story.segment.shot3_steam} media={pov3-aud.media} domain={pov3-aud.domain} language="en"/>
+  <whisperx:Alignment id="pov4-align" narrative={story}
+    segment={story.segment.shot4_lid} media={pov4-aud.media} domain={pov4-aud.domain} language="en"/>
+  <whisperx:Alignment id="pov5-align" narrative={story}
+    segment={story.segment.shot5_payoff} media={pov5-aud.media} domain={pov5-aud.domain} language="en"/>
+  <whisperx:Alignment id="pov6-align" narrative={story}
+    segment={story.segment.shot6_cta} media={pov6-aud.media} domain={pov6-aud.domain} language="en"/>
+
+  <time:Timeline id="speech" clock={clock} end="pov6.end">
+    <time:Window id="pov1" from="start" for={pov1-aud.extent}/>
+    <time:Window id="pov2" from="pov1.end" for={pov2-aud.extent}/>
+    <time:Window id="pov3" from="pov2.end" for={pov3-aud.extent}/>
+    <time:Window id="pov4" from="pov3.end" for={pov4-aud.extent}/>
+    <time:Window id="pov5" from="pov4.end" for={pov5-aud.extent}/>
+    <time:Window id="pov6" from="pov5.end" for={pov6-aud.extent}/>
+  </time:Timeline>
+
+  <semantic:Projection id="story-time" narrative={story} timeline={speech.timeline}>
+    <semantic:Map alignment={pov1-align.alignment} domain={pov1-aud.domain} window={speech.pov1}/>
+    <semantic:Map alignment={pov2-align.alignment} domain={pov2-aud.domain} window={speech.pov2}/>
+    <semantic:Map alignment={pov3-align.alignment} domain={pov3-aud.domain} window={speech.pov3}/>
+    <semantic:Map alignment={pov4-align.alignment} domain={pov4-aud.domain} window={speech.pov4}/>
+    <semantic:Map alignment={pov5-align.alignment} domain={pov5-aud.domain} window={speech.pov5}/>
+    <semantic:Map alignment={pov6-align.alignment} domain={pov6-aud.domain} window={speech.pov6}/>
+  </semantic:Projection>
+
+  <audio:Track id="mix" timeline={speech.timeline}>
+    <audio:Clip id="pov1-audio" source={pov1-aud.media} during={speech.pov1}/>
+    <audio:Clip id="pov2-audio" source={pov2-aud.media} during={speech.pov2}/>
+    <audio:Clip id="pov3-audio" source={pov3-aud.media} during={speech.pov3}/>
+    <audio:Clip id="pov4-audio" source={pov4-aud.media} during={speech.pov4}/>
+    <audio:Clip id="pov5-audio" source={pov5-aud.media} during={speech.pov5}/>
+    <audio:Clip id="pov6-audio" source={pov6-aud.media} during={speech.pov6}/>
+  </audio:Track>
+
+  <visual:Track id="picture" timeline={speech.timeline}>
+    <visual:Clip id="pov1-pic" media={pov1-vid.media} during={speech.pov1}
+      frame={full-frame} z="0" fit="cover"/>
+    <visual:Clip id="pov2-pic" media={pov2-vid.media} during={speech.pov2}
+      frame={full-frame} z="0" fit="cover"/>
+    <visual:Clip id="pov3-pic" media={pov3-vid.media} during={speech.pov3}
+      frame={full-frame} z="0" fit="cover"/>
+    <visual:Clip id="pov4-pic" media={pov4-vid.media} during={speech.pov4}
+      frame={full-frame} z="0" fit="cover"/>
+    <visual:Clip id="pov5-pic" media={pov5-vid.media} during={speech.pov5}
+      frame={full-frame} z="0" fit="cover"/>
+    <visual:Clip id="pov6-pic" media={pov6-vid.media} during={speech.pov6}
+      frame={full-frame} z="0" fit="cover"/>
+  </visual:Track>
+
+  <fonts:Face id="caption-font" package="@fontsource-variable/inter" weight="600" style="normal"/>
+  <caption-fine:Style id="caption-style" recipe={recipes.caption.native} font={caption-font}/>
+  <narrative-caption:Timing id="caption-timing" document={story.caption}
+    binding={story.caption-binding} projection={story-time}/>
+  <caption-fine:Caption id="captions" document={story.caption} timing={caption-timing}
+    timeline={speech.timeline} within={vertical.bounds}>
+    <caption-fine:Use style={caption-style}/>
+  </caption-fine:Caption>
+
+  <film:Film id="main" canvas={vertical.canvas} timeline={speech.timeline}
+    appearance={recipes.film.vertical}>
+    <film:Track source={picture.visual}/>
+    <film:Track source={mix.audio}/>
+    <film:Track source={captions.visual}/>
+  </film:Film>
+  <html:Video id="final" composition={main.composition} timeline={speech.timeline}/>
+</svml>

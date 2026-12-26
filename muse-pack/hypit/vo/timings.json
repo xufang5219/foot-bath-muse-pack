@@ -1,0 +1,491 @@
+[
+  {
+    "id": "pov1",
+    "key": "shot1_hook",
+    "text": "Apparently resting in my house is optional, so I hide this foldable tub under our couch.",
+    "audio": "/home/antigravity/foot-bath-clone/productions/foldable-foot-bath-en/v2-pov/drafts/vo/pov1.mp3",
+    "raw_duration": 5.088,
+    "words": [
+      {
+        "text": "Apparently",
+        "start": 0.1,
+        "duration": 0.559541
+      },
+      {
+        "text": "resting",
+        "start": 0.671416,
+        "duration": 0.34525
+      },
+      {
+        "text": "in",
+        "start": 1.028583,
+        "duration": 0.071416
+      },
+      {
+        "text": "my",
+        "start": 1.111916,
+        "duration": 0.130958
+      },
+      {
+        "text": "house",
+        "start": 1.25475,
+        "duration": 0.261916
+      },
+      {
+        "text": "is",
+        "start": 1.528583,
+        "duration": 0.107125
+      },
+      {
+        "text": "optional",
+        "start": 1.659541,
+        "duration": 0.523791
+      },
+      {
+        "text": "so",
+        "start": 2.290458,
+        "duration": 0.226208
+      },
+      {
+        "text": "I",
+        "start": 2.528583,
+        "duration": 0.130958
+      },
+      {
+        "text": "hide",
+        "start": 2.671416,
+        "duration": 0.261916
+      },
+      {
+        "text": "this",
+        "start": 2.94525,
+        "duration": 0.190458
+      },
+      {
+        "text": "foldable",
+        "start": 3.147625,
+        "duration": 0.416666
+      },
+      {
+        "text": "tub",
+        "start": 3.576208,
+        "duration": 0.285708
+      },
+      {
+        "text": "under",
+        "start": 3.885708,
+        "duration": 0.214291
+      },
+      {
+        "text": "our",
+        "start": 4.111916,
+        "duration": 0.09525
+      },
+      {
+        "text": "couch",
+        "start": 4.219041,
+        "duration": 0.511916
+      }
+    ]
+  },
+  {
+    "id": "pov2",
+    "key": "shot2_expand",
+    "text": "My husband laughed when it arrived. Honestly, now he steals it every night.",
+    "audio": "/home/antigravity/foot-bath-clone/productions/foldable-foot-bath-en/v2-pov/drafts/vo/pov2.mp3",
+    "raw_duration": 4.752,
+    "words": [
+      {
+        "text": "My",
+        "start": 0.1,
+        "duration": 0.214291
+      },
+      {
+        "text": "husband",
+        "start": 0.326208,
+        "duration": 0.416666
+      },
+      {
+        "text": "laughed",
+        "start": 0.75475,
+        "duration": 0.369041
+      },
+      {
+        "text": "when",
+        "start": 1.135708,
+        "duration": 0.09525
+      },
+      {
+        "text": "it",
+        "start": 1.242875,
+        "duration": 0.059541
+      },
+      {
+        "text": "arrived",
+        "start": 1.314291,
+        "duration": 0.571416
+      },
+      {
+        "text": "Honestly",
+        "start": 2.228583,
+        "duration": 0.607125
+      },
+      {
+        "text": "now",
+        "start": 2.930958,
+        "duration": 0.166666
+      },
+      {
+        "text": "he",
+        "start": 3.109541,
+        "duration": 0.190458
+      },
+      {
+        "text": "steals",
+        "start": 3.311916,
+        "duration": 0.40475
+      },
+      {
+        "text": "it",
+        "start": 3.728583,
+        "duration": 0.09525
+      },
+      {
+        "text": "every",
+        "start": 3.847625,
+        "duration": 0.214291
+      },
+      {
+        "text": "night",
+        "start": 4.073791,
+        "duration": 0.333333
+      }
+    ]
+  },
+  {
+    "id": "pov3",
+    "key": "shot3_steam",
+    "text": "No cords or clutter. Just plain hot water from the kettle and real steam.",
+    "audio": "/home/antigravity/foot-bath-clone/productions/foldable-foot-bath-en/v2-pov/drafts/vo/pov3.mp3",
+    "raw_duration": 4.872,
+    "words": [
+      {
+        "text": "No",
+        "start": 0.1,
+        "duration": 0.261916
+      },
+      {
+        "text": "cords",
+        "start": 0.373791,
+        "duration": 0.392875
+      },
+      {
+        "text": "or",
+        "start": 0.778583,
+        "duration": 0.190458
+      },
+      {
+        "text": "clutter",
+        "start": 0.980958,
+        "duration": 0.440458
+      },
+      {
+        "text": "Just",
+        "start": 1.764291,
+        "duration": 0.309541
+      },
+      {
+        "text": "plain",
+        "start": 2.085708,
+        "duration": 0.226208
+      },
+      {
+        "text": "hot",
+        "start": 2.323791,
+        "duration": 0.25
+      },
+      {
+        "text": "water",
+        "start": 2.585708,
+        "duration": 0.369041
+      },
+      {
+        "text": "from",
+        "start": 2.966666,
+        "duration": 0.15475
+      },
+      {
+        "text": "the",
+        "start": 3.133333,
+        "duration": 0.071416
+      },
+      {
+        "text": "kettle",
+        "start": 3.216666,
+        "duration": 0.416666
+      },
+      {
+        "text": "and",
+        "start": 3.64525,
+        "duration": 0.130958
+      },
+      {
+        "text": "real",
+        "start": 3.835708,
+        "duration": 0.214291
+      },
+      {
+        "text": "steam",
+        "start": 4.061916,
+        "duration": 0.452375
+      }
+    ]
+  },
+  {
+    "id": "pov4",
+    "key": "shot4_lid",
+    "text": "And this half lid holds the warmth in without splashing my rug.",
+    "audio": "/home/antigravity/foot-bath-clone/productions/foldable-foot-bath-en/v2-pov/drafts/vo/pov4.mp3",
+    "raw_duration": 3.912,
+    "words": [
+      {
+        "text": "And",
+        "start": 0.1,
+        "duration": 0.214291
+      },
+      {
+        "text": "this",
+        "start": 0.326208,
+        "duration": 0.166666
+      },
+      {
+        "text": "half",
+        "start": 0.50475,
+        "duration": 0.273791
+      },
+      {
+        "text": "lid",
+        "start": 0.790458,
+        "duration": 0.273791
+      },
+      {
+        "text": "holds",
+        "start": 1.076208,
+        "duration": 0.273791
+      },
+      {
+        "text": "the",
+        "start": 1.361916,
+        "duration": 0.130958
+      },
+      {
+        "text": "warmth",
+        "start": 1.50475,
+        "duration": 0.380958
+      },
+      {
+        "text": "in",
+        "start": 1.909541,
+        "duration": 0.166666
+      },
+      {
+        "text": "without",
+        "start": 2.088083,
+        "duration": 0.309541
+      },
+      {
+        "text": "splashing",
+        "start": 2.409541,
+        "duration": 0.535708
+      },
+      {
+        "text": "my",
+        "start": 2.957125,
+        "duration": 0.15475
+      },
+      {
+        "text": "rug",
+        "start": 3.123791,
+        "duration": 0.428583
+      }
+    ]
+  },
+  {
+    "id": "pov5",
+    "key": "shot5_payoff",
+    "text": "Flex your toes for five seconds. I promise you'll notice how tired your feet actually feel.",
+    "audio": "/home/antigravity/foot-bath-clone/productions/foldable-foot-bath-en/v2-pov/drafts/vo/pov5.mp3",
+    "raw_duration": 5.952,
+    "words": [
+      {
+        "text": "Flex",
+        "start": 0.1,
+        "duration": 0.369041
+      },
+      {
+        "text": "your",
+        "start": 0.480958,
+        "duration": 0.119041
+      },
+      {
+        "text": "toes",
+        "start": 0.611916,
+        "duration": 0.321416
+      },
+      {
+        "text": "for",
+        "start": 0.94525,
+        "duration": 0.142875
+      },
+      {
+        "text": "five",
+        "start": 1.1,
+        "duration": 0.261916
+      },
+      {
+        "text": "seconds",
+        "start": 1.373791,
+        "duration": 0.571416
+      },
+      {
+        "text": "I",
+        "start": 2.288083,
+        "duration": 0.238083
+      },
+      {
+        "text": "promise",
+        "start": 2.538083,
+        "duration": 0.523791
+      },
+      {
+        "text": "you'll",
+        "start": 3.073791,
+        "duration": 0.142875
+      },
+      {
+        "text": "notice",
+        "start": 3.228583,
+        "duration": 0.369041
+      },
+      {
+        "text": "how",
+        "start": 3.609541,
+        "duration": 0.15475
+      },
+      {
+        "text": "tired",
+        "start": 3.776208,
+        "duration": 0.40475
+      },
+      {
+        "text": "your",
+        "start": 4.192875,
+        "duration": 0.119041
+      },
+      {
+        "text": "feet",
+        "start": 4.323791,
+        "duration": 0.333333
+      },
+      {
+        "text": "actually",
+        "start": 4.728583,
+        "duration": 0.40475
+      },
+      {
+        "text": "feel",
+        "start": 5.14525,
+        "duration": 0.452375
+      }
+    ]
+  },
+  {
+    "id": "pov6",
+    "key": "shot6_cta",
+    "text": "Tucks right beside the couch. I linked it down below if you're a homebody like me.",
+    "audio": "/home/antigravity/foot-bath-clone/productions/foldable-foot-bath-en/v2-pov/drafts/vo/pov6.mp3",
+    "raw_duration": 4.8,
+    "words": [
+      {
+        "text": "Tucks",
+        "start": 0.1,
+        "duration": 0.357125
+      },
+      {
+        "text": "right",
+        "start": 0.469041,
+        "duration": 0.238083
+      },
+      {
+        "text": "beside",
+        "start": 0.730958,
+        "duration": 0.357125
+      },
+      {
+        "text": "the",
+        "start": 1.1,
+        "duration": 0.059541
+      },
+      {
+        "text": "couch",
+        "start": 1.171416,
+        "duration": 0.535708
+      },
+      {
+        "text": "I",
+        "start": 2.05,
+        "duration": 0.202375
+      },
+      {
+        "text": "linked",
+        "start": 2.264291,
+        "duration": 0.226208
+      },
+      {
+        "text": "it",
+        "start": 2.502375,
+        "duration": 0.083333
+      },
+      {
+        "text": "down",
+        "start": 2.597625,
+        "duration": 0.214291
+      },
+      {
+        "text": "below",
+        "start": 2.823791,
+        "duration": 0.34525
+      },
+      {
+        "text": "if",
+        "start": 3.180958,
+        "duration": 0.119041
+      },
+      {
+        "text": "you're",
+        "start": 3.311916,
+        "duration": 0.107125
+      },
+      {
+        "text": "a",
+        "start": 3.430958,
+        "duration": 0.047625
+      },
+      {
+        "text": "homebody",
+        "start": 3.490458,
+        "duration": 0.428583
+      },
+      {
+        "text": "like",
+        "start": 3.930958,
+        "duration": 0.214291
+      },
+      {
+        "text": "me",
+        "start": 4.157125,
+        "duration": 0.297625
+      }
+    ]
+  }
+]
